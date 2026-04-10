@@ -1,0 +1,3114 @@
+[
+  {
+    "id": "plastic-bottle",
+    "material": "Plastic Bottle (PET)",
+    "keywords": [
+      "plastic",
+      "bottle",
+      "pet",
+      "container",
+      "soda"
+    ],
+    "category": "Plastic",
+    "transformations": [
+      {
+        "product": "Vertical Garden Planter",
+        "value": "₹1,400 - ₹2,350",
+        "difficulty": "Easy",
+        "tools": [
+          "Scissors",
+          "Nylon Rope",
+          "Soil"
+        ],
+        "description": "Transform single-use bottles into a sophisticated vertical garden system. Perfect for urban herbs.",
+        "business_model": "Eco-Decor Subscription: Sell pre-assembled herb kits for urban apartments.",
+        "steps": [
+          "Clean bottles",
+          "Cut rectangular opening",
+          "Punch drainage holes",
+          "Thread rope through caps",
+          "Fill with soil and seeds"
+        ],
+        "scaling": "Partner with local cafes for bottle supply and sell through local plant markets.",
+        "image": "/src/assets/products/pet_garden.png"
+      },
+      {
+        "product": "Geometric Pendant Lamp",
+        "value": "₹4,200 - ₹7,500",
+        "difficulty": "Medium",
+        "tools": [
+          "Precision Knife",
+          "Hot Glue",
+          "Pendant Light Kit"
+        ],
+        "description": "Intricate tessellated designs made from sliced PET segments. High-end aesthetic for modern homes.",
+        "steps": [
+          "Wash bottles",
+          "Slice into rings or tessellated patterns",
+          "Interlock segments with hot glue",
+          "Attach light fixture",
+          "Test for safety"
+        ],
+        "scaling": "Use laser cutters for precision and sell on artisan platforms like Etsy."
+      },
+      {
+        "product": "Recycled PET Fabric",
+        "value": "₹1,020/meter",
+        "difficulty": "Hard",
+        "tools": [
+          "Shredder",
+          "Extruder",
+          "Spinning Unit"
+        ],
+        "description": "High-quality rPET fibers for sustainable apparel and accessories.",
+        "steps": [
+          "Grind bottles into flakes",
+          "Wash and de-contaminate",
+          "Melt and extrude into filaments",
+          "Spin into yarn",
+          "Weave into fabric"
+        ],
+        "scaling": "Requires industrial-scale machinery. Ideal for B2B supply to eco-fashion brands."
+      },
+      {
+        "product": "Self-Watering Planter",
+        "value": "₹1,100 - ₹1,700",
+        "difficulty": "Easy",
+        "tools": [
+          "Cutter",
+          "Wicking Cord"
+        ],
+        "description": "Smart, dual-chamber container that automatically draws water from a reservoir.",
+        "steps": [
+          "Cut bottle in half",
+          "Invert top into bottom",
+          "Thread wick through cap",
+          "Add water to base"
+        ],
+        "scaling": "Gift-ready packaging for beginner gardeners."
+      },
+      {
+        "product": "Bird Feeder Hub",
+        "value": "₹750 - ₹1,400",
+        "difficulty": "Easy",
+        "tools": [
+          "Scissors",
+          "Wooden Spoon",
+          "Glue"
+        ],
+        "description": "Simple but effective bird feeders using spoons as perches.",
+        "steps": [
+          "Cut small holes on opposite sides",
+          "Insert wooden spoon through",
+          "Fill with seeds",
+          "Hang from tree"
+        ],
+        "scaling": "Bundle with birdseed and sell to local garden centers."
+      },
+      {
+        "product": "Industrial 3D Filament",
+        "value": "₹2,330/kg",
+        "difficulty": "Hard",
+        "tools": [
+          "Filament Extruder",
+          "Cooling Bath"
+        ],
+        "description": "Upcycling PET waste into functional 3D printing material.",
+        "steps": [
+          "Clean and dry PET flakes",
+          "Melt and extrude at 250°C",
+          "Cool in water bath",
+          "Spool for 3D printers"
+        ],
+        "scaling": "B2B sales to maker spaces and engineering firms."
+      },
+      {
+        "product": "Ocean-Bound Plastic Tile",
+        "value": "₹3,450 - ₹5,800 per sq.ft",
+        "difficulty": "Hard",
+        "tools": [
+          "Industrial Press",
+          "Custom Molds",
+          "Heat Plates"
+        ],
+        "description": "High-durability decorative flooring tiles made from 100% recycled PET.",
+        "steps": [
+          "Shred PET into uniform flakes",
+          "Mix with UV-stabilized pigments",
+          "Compress under high heat",
+          "Cut to precision dimensions"
+        ],
+        "scaling": "Contracting with eco-interior design firms for sustainable flooring solutions."
+      },
+      {
+        "product": "Designer Eyewear Frames",
+        "value": "₹7,200 - ₹12,500",
+        "difficulty": "Hard",
+        "tools": [
+          "CNC Mill",
+          "Precision Polisher",
+          "Component Kit"
+        ],
+        "description": "Boutique, eco-conscious eyewear frames with a unique translucent finish.",
+        "steps": [
+          "Form thick PET blocks through heat pressing",
+          "CNC mill frames and arms",
+          "Hand polish for clarity",
+          "Assemble with high-quality hinges"
+        ],
+        "scaling": "B2C online boutique and luxury optical store partnerships."
+      },
+      {
+        "product": "Acoustic Insulation Felt",
+        "value": "₹450 per sq.m",
+        "difficulty": "Medium",
+        "tools": [
+          "Carding Machine",
+          "Needle Puncher"
+        ],
+        "description": "Superior sound-dampening felt panels for modern office spaces.",
+        "steps": [
+          "Convert PET into fine fiber",
+          "Layer fiber sheets",
+          "Needle-punch for density",
+          "Cut into geometric wall panels"
+        ],
+        "scaling": "Supply to office renovation contractors focused on sustainability."
+      },
+      {
+        "product": "Eco-Brick Building Blocks",
+        "value": "₹15 - ₹25 per brick",
+        "difficulty": "Easy",
+        "tools": [
+          "Packing Stick",
+          "Standardized Molds"
+        ],
+        "description": "Low-cost, high-insulation building material for sustainable community centers.",
+        "steps": [
+          "Pack clean, dry soft plastics into PET bottles",
+          "Ensure density of 0.33g/ml",
+          "Seal with caps",
+          "Stack with clay or cement mortar"
+        ],
+        "scaling": "CSR-funded community building projects in rural regions."
+      },
+      {
+        "product": "Precision Geodesic Connectors",
+        "value": "₹1,400 per set",
+        "difficulty": "Medium",
+        "tools": [
+          "Injection Mold (Hand Powered)",
+          "Finishing Tools"
+        ],
+        "description": "Structural hubs for building low-cost geodesic greenhouses.",
+        "steps": [
+          "Melt PET flakes in small batch",
+          "Inject into precision hubs",
+          "Flash trim and deburr",
+          "Stress test"
+        ],
+        "scaling": "Sales to urban farmers and sustainable garden tech startups."
+      },
+      {
+        "product": "Industrial Packing Straps",
+        "value": "₹1,850 per roll",
+        "difficulty": "Hard",
+        "tools": [
+          "Strap Extruder",
+          "Winder Unit"
+        ],
+        "description": "High-tensile strength strapping for logistics and industrial packaging.",
+        "steps": [
+          "Resin filtration of PET waste",
+          "Extrude into continuous bands",
+          "Cool and emboss surface",
+          "Spool for industrial use"
+        ],
+        "scaling": "B2B supply to logistics hubs and manufacturing plants."
+      }
+    ]
+  },
+  {
+    "id": "wood-pallets",
+    "material": "Wooden Pallets",
+    "keywords": [
+      "wood",
+      "pallet",
+      "timber",
+      "crate",
+      "shipping"
+    ],
+    "category": "Wood",
+    "transformations": [
+      {
+        "product": "Industrial Coffee Table",
+        "value": "₹11,150 - ₹23,300",
+        "difficulty": "Medium",
+        "tools": [
+          "Sander",
+          "Wood Stain",
+          "Hairpin Legs"
+        ],
+        "description": "Restored pallet wood with a high-end finish and modern metal legs.",
+        "steps": [
+          "Disassemble pallet",
+          "Sand boards smooth",
+          "Join boards to form top",
+          "Apply stain/sealant",
+          "Attach hairpin legs"
+        ],
+        "scaling": "Create custom designs for boutique hotels and offices.",
+        "image": "/src/assets/products/pallet_table.png"
+      },
+      {
+        "product": "Modular Vertical Shelf",
+        "value": "₹4,200 - ₹8,400",
+        "difficulty": "Medium",
+        "tools": [
+          "Saw",
+          "Mounting Brackets",
+          "Drill"
+        ],
+        "description": "Elegant wall-mounted storage solution for books or plants.",
+        "steps": [
+          "Use the structural pallet part",
+          "Add shelf inserts",
+          "Sand and paint",
+          "Mount to wall"
+        ],
+        "scaling": "Sell as DIY kits or pre-assembled units."
+      },
+      {
+        "product": "Rustic Garden Bench",
+        "value": "₹14,000 - ₹37,500",
+        "difficulty": "Hard",
+        "tools": [
+          "Circular Saw",
+          "Sander",
+          "Heavy Duty Screws"
+        ],
+        "description": "Durable, high-quality outdoor seating with a reclaimed aesthetic.",
+        "steps": [
+          "Plan the bench frame",
+          "Cut structural beams",
+          "Assemble with weather-treated screws",
+          "Fine sand and seal"
+        ],
+        "scaling": "Offer custom dimensions and engravings."
+      },
+      {
+        "product": "Artisanal Serving Tray",
+        "value": "₹3,250 - ₹5,600",
+        "difficulty": "Easy",
+        "tools": [
+          "Hand Saw",
+          "Sandpaper",
+          "Leather Handles"
+        ],
+        "description": "Small-scale utility piece focusing on wood grain and texture.",
+        "steps": [
+          "Cut small plank sections",
+          "Assemble with border",
+          "Finish with food-safe oil",
+          "Add leather handles"
+        ],
+        "scaling": "Ideal for holiday gift workshops or craft markets."
+      },
+      {
+        "product": "Sustainable Fence Panels",
+        "value": "₹1,850 per panel",
+        "difficulty": "Medium",
+        "tools": [
+          "Nail Gun",
+          "Hammer",
+          "Weather Sealant"
+        ],
+        "description": "Scalable solution for low-cost, eco-friendly property boundaries.",
+        "steps": [
+          "Clean pallets",
+          "Remove hazardous nails",
+          "Stain for protection",
+          "Install consecutively"
+        ],
+        "scaling": "Service-based model: Installation and maintenance for gardens."
+      },
+      {
+        "product": "Acoustic Wall Art",
+        "value": "₹7,450 - ₹18,650",
+        "difficulty": "Medium",
+        "tools": [
+          "Mitre Saw",
+          "Wood Glue"
+        ],
+        "description": "Geometric wall decor that also dampens sound in modern rooms.",
+        "steps": [
+          "Slice wood into various thicknesses",
+          "Arrange on backing board",
+          "Glue and finish with clear coat"
+        ],
+        "scaling": "Corporate office decor installations."
+      },
+      {
+        "product": "Urban Compost Bin",
+        "value": "₹5,800 - ₹9,300",
+        "difficulty": "Easy",
+        "tools": [
+          "Drill",
+          "Heavy Duty Screws",
+          "Wire Mesh"
+        ],
+        "description": "Robust, high-capacity garden composter made from heat-treated pallet slabs.",
+        "steps": [
+          "Dismantle and sand boards",
+          "Assemble 4-sided frame",
+          "Add wire mesh base for aeration",
+          "Attach hinged lid"
+        ],
+        "scaling": "Sales to local community gardens and eco-conscious homeowners."
+      },
+      {
+        "product": "Modular Hive Wine Rack",
+        "value": "₹12,500 - ₹25,000",
+        "difficulty": "Hard",
+        "tools": [
+          "Mitre Saw",
+          "Wood Joinery Kit",
+          "Stain"
+        ],
+        "description": "Sophisticated, expandable storage for wine collections using reclaimed oak pallets.",
+        "steps": [
+          "Precision cut diamond or hex units",
+          "Glue and pin joinery",
+          "Hand-apply dark walnut stain",
+          "Modularize for stacking"
+        ],
+        "scaling": "Boutique wine stores and high-end restaurant decor."
+      },
+      {
+        "product": "Sustainable Pet Sanctuary",
+        "value": "₹8,400 - ₹15,800",
+        "difficulty": "Medium",
+        "tools": [
+          "Jigsaw",
+          "Sander",
+          "Non-toxic Finish"
+        ],
+        "description": "Premium, durable indoor pet houses with a rustic industrial design.",
+        "steps": [
+          "Build structural base",
+          "Sheet the sides with pallet planks",
+          "Add raised feet for airflow",
+          "Finish with pet-safe oil"
+        ],
+        "scaling": "Custom pet furniture for luxury boutique pet stores."
+      },
+      {
+        "product": "Recycled Wood Bike Rack",
+        "value": "₹4,200 per unit",
+        "difficulty": "Easy",
+        "tools": [
+          "Handsaw",
+          "Long Screws"
+        ],
+        "description": "Simple, functional vertical or horizontal bike storage for tight urban spaces.",
+        "steps": [
+          "Create a heavy base block",
+          "Install vertical guide slats",
+          "Ensure slot width matches various tires",
+          "Anchor for stability"
+        ],
+        "scaling": "Supply to local apartment complexes and universities."
+      },
+      {
+        "product": "Urban Garden Bar Hub",
+        "value": "₹32,500 - ₹65,000",
+        "difficulty": "Hard",
+        "tools": [
+          "Circular Saw",
+          "Belt Sander",
+          "Protective Sealant"
+        ],
+        "description": "The ultimate outdoor entertaining centerpiece made entirely from reclaimed shipping wood.",
+        "steps": [
+          "Construct a heavy timber frame",
+          "Panel sides with aged pallet wood",
+          "Add shelving and worktop",
+          "Multi-coat weatherproofing"
+        ],
+        "scaling": "Bespoke garden kitchen builds and events equipment hire."
+      },
+      {
+        "product": "Bespoke Pallet Ceiling Tiles",
+        "value": "₹1,200 per tile",
+        "difficulty": "Hard",
+        "tools": [
+          "Table Saw",
+          "Drum Sander",
+          "Nail Gun"
+        ],
+        "description": "Warm, textured ceiling cladding providing high-end reclaimed aesthetic to cafes and offices.",
+        "steps": [
+          "Plan planks to uniform thickness",
+          "Cut to interlocking sizes",
+          "Light sand to retain patina",
+          "Install with air-nailer"
+        ],
+        "scaling": "Contracting for commercial interior design projects."
+      }
+    ]
+  },
+  {
+    "id": "old-jeans",
+    "material": "Old Denim Jeans",
+    "keywords": [
+      "jeans",
+      "denim",
+      "pants",
+      "cloth",
+      "textile"
+    ],
+    "category": "Textiles",
+    "transformations": [
+      {
+        "product": "Upcycled Multi-Pocket Tote",
+        "value": "₹2,800 - ₹5,100",
+        "difficulty": "Medium",
+        "tools": [
+          "Sewing Machine",
+          "Fabric Scissors",
+          "Thread"
+        ],
+        "description": "Durable, fashionable bags using the original pockets and seams of the denim.",
+        "steps": [
+          "Cut jeans to bag height",
+          "Sew the bottom seam",
+          "Attach denim straps",
+          "Add inner lining"
+        ],
+        "scaling": "Introduce unique patchwork patterns for limited edition drops.",
+        "image": "/src/assets/products/denim_tote.png"
+      },
+      {
+        "product": "Denim Insulation Shards",
+        "value": "₹185 per sq.ft",
+        "difficulty": "Hard",
+        "tools": [
+          "Industrial Shredder",
+          "Fire Retardant Spray"
+        ],
+        "description": "Eco-friendly, superior soundproofing home insulation.",
+        "steps": [
+          "Remove all zippers/buttons",
+          "Shred into high-volume fiber",
+          "Treat with fire retardants",
+          "Compress into batts"
+        ],
+        "scaling": "Supplier role for green architecture and construction."
+      },
+      {
+        "product": "Braided Recycled Denim Rug",
+        "value": "₹7,450 - ₹14,000",
+        "difficulty": "Medium",
+        "tools": [
+          "Fabric Glue",
+          "Heavy Duty Sewing Kit"
+        ],
+        "description": "Modern, textured floor covering made from braided denim strips.",
+        "steps": [
+          "Cut denim into long strips",
+          "Braid three strips together",
+          "Coil and sew the braid in a spiral",
+          "Lock edges"
+        ],
+        "scaling": "Custom rug design for interior designers."
+      },
+      {
+        "product": "Denim Tablet/Laptop Sleeve",
+        "value": "₹1,400 - ₹3,250",
+        "difficulty": "Easy",
+        "tools": [
+          "Velcro",
+          "Sewing Machine"
+        ],
+        "description": "Minimalist tech accessories for eco-conscious students.",
+        "steps": [
+          "Measure device",
+          "Cut two layers of denim",
+          "Insert padding layer",
+          "Sew and add closure"
+        ],
+        "scaling": "Custom branding for universities or companies."
+      },
+      {
+        "product": "Fabric Scraps Stationery",
+        "value": "₹1,100 per set",
+        "difficulty": "Easy",
+        "tools": [
+          "Glue Stick",
+          "Recycled Cardboard"
+        ],
+        "description": "Using small denim remnants for textures on notebook covers.",
+        "steps": [
+          "Cut small denim pieces",
+          "Apply to cardboard covers",
+          "Bind with twine",
+          "Package neatly"
+        ],
+        "scaling": "Bulk orders for eco-conferences."
+      },
+      {
+        "product": "Pet Chew Toys",
+        "value": "₹450 - ₹1,400",
+        "difficulty": "Easy",
+        "tools": [
+          "Industrial Scissors"
+        ],
+        "description": "Indestructible dog toys made by knotting thick denim strips.",
+        "steps": [
+          "Cut denim into wide bands",
+          "Knot multiple times",
+          "Fray the ends for interest",
+          "Safety test"
+        ],
+        "scaling": "Sustainable pet store supply model."
+      },
+      {
+        "product": "Patchwork Pouf Ottoman",
+        "value": "₹11,150 - ₹18,600",
+        "difficulty": "Hard",
+        "tools": [
+          "Sewing Machine",
+          "Scrap Filling",
+          "Pins"
+        ],
+        "description": "High-end floor seating made from recycled denim fragments in a tiled mosaic pattern.",
+        "steps": [
+          "Cut denim into various sizes",
+          "Piece together into 5 large panels",
+          "Internal structure filling",
+          "Blind-stitch remaining seams"
+        ],
+        "scaling": "Boutique interior design shops and lifestyle brands."
+      },
+      {
+        "product": "Sustainable Workman's Apron",
+        "value": "₹3,250 - ₹5,600",
+        "difficulty": "Medium",
+        "tools": [
+          "Heavy-duty Thread",
+          "Machine",
+          "Grommet Kit"
+        ],
+        "description": "Extra-durable specialized aprons using double-stitched denim and leather-accent straps.",
+        "steps": [
+          "Use original jeans front panel",
+          "Incorporate pockets for tools",
+          "Reinforce stress points",
+          "Install grommets and straps"
+        ],
+        "scaling": "Bulk orders for artisan studios and creative workshops."
+      },
+      {
+        "product": "Hanging Garden Wall Organizer",
+        "value": "₹2,800 - ₹4,200",
+        "difficulty": "Easy",
+        "tools": [
+          "Wooden Rod",
+          "Fabric Glue",
+          "Jeans Pockets"
+        ],
+        "description": "A stylish vertical storage system utilizing the actual pockets of used jeans.",
+        "steps": [
+          "Retain large back pockets with border",
+          "Mount to a large backing panel",
+          "Slide through wooden support",
+          "Add rope for hanging"
+        ],
+        "scaling": "Ideal for student dorm decor and craft storage."
+      },
+      {
+        "product": "Sustainable Indoor Slippers",
+        "value": "₹1,400 - ₹2,350",
+        "difficulty": "Medium",
+        "tools": [
+          "Cardboard (for sole)",
+          "Glue",
+          "Needle/Thread"
+        ],
+        "description": "Soft-sole indoor footwear with thick denim padding for durability.",
+        "steps": [
+          "Trace foot pattern",
+          "Build layered denim sole",
+          "Sew denim upper with cross-stitch",
+          "Add non-toxic grip at base"
+        ],
+        "scaling": "Spa and hospitality amenity partnership."
+      },
+      {
+        "product": "Denim-Reinforced Concrete Tile",
+        "value": "₹450 per unit",
+        "difficulty": "Hard",
+        "tools": [
+          "Concrete Mix",
+          "Denim Scraps",
+          "Molds"
+        ],
+        "description": "Innovative structural tiles using denim fibers as reinforcement for carbon-neutral building.",
+        "steps": [
+          "Shred denim into loose fiber",
+          "Incorporate into cement slurry",
+          "Vibrate in molds",
+          "Cure for 7 days"
+        ],
+        "scaling": "Sales to green construction firms and tech campuses."
+      },
+      {
+        "product": "Designer Denim Pillow Cases",
+        "value": "₹2,350 per pair",
+        "difficulty": "Easy",
+        "tools": [
+          "Zipper",
+          "Pins",
+          "Sewing Machine"
+        ],
+        "description": "Textured, minimalist home accessories using premium faded denim shades.",
+        "steps": [
+          "Cut large squares of consistent denim",
+          "Overlock internal seams",
+          "Insert hidden zipper",
+          "Embellish with contrast stitching"
+        ],
+        "scaling": "Online artisan shops and curated home stores."
+      }
+    ]
+  },
+  {
+    "id": "cardboard-paper",
+    "material": "Cardboard & Paper",
+    "keywords": [
+      "cardboard",
+      "paper",
+      "box",
+      "newspaper",
+      "packaging",
+      "carton"
+    ],
+    "category": "Paper",
+    "transformations": [
+      {
+        "product": "Geometric Wall Tiles",
+        "value": "₹1,800 - ₹4,500",
+        "difficulty": "Medium",
+        "tools": [
+          "Precision Knife",
+          "Glue",
+          "Metallic Paint"
+        ],
+        "description": "Intricate 3D wall decor that mimics high-end acoustic panels.",
+        "steps": [
+          "Cut cardboard into geometric shapes",
+          "Fold and glue for 3D effect",
+          "Prime and paint with metallic finish",
+          "Seal for durability"
+        ],
+        "scaling": "Sell as DIY wall kits or bespoke interior installations."
+      },
+      {
+        "product": "Cat furniture / Scratcher",
+        "value": "₹1,200 - ₹3,000",
+        "difficulty": "Easy",
+        "tools": [
+          "Box Cutter",
+          "Non-toxic Glue"
+        ],
+        "description": "Layered cardboard structures that cats love to scratch and lounge on.",
+        "steps": [
+          "Cut strips of cardboard",
+          "Roll tightly with glue between layers",
+          "Shape into lounge or dome",
+          "Sand edges"
+        ],
+        "scaling": "Local pet store distribution and online marketplace niche."
+      },
+      {
+        "product": "Paper Pulp Designer Bowls",
+        "value": "₹2,500 - ₹6,000",
+        "difficulty": "Medium",
+        "tools": [
+          "Blender",
+          "Plaster Molds",
+          "Pigments"
+        ],
+        "description": "Organic, minimalist bowls with a concrete-like aesthetic.",
+        "steps": [
+          "Shred paper and soak",
+          "Blend into pulp",
+          "Mix with natural binders and pigment",
+          "Press into molds",
+          "Dry and seal"
+        ],
+        "scaling": "Boutique home decor stores and upscale craft fairs."
+      },
+      {
+        "product": "Eco-Friendly Laptop Stand",
+        "value": "₹900 - ₹1,800",
+        "difficulty": "Easy",
+        "tools": [
+          "Cutter",
+          "Ruler"
+        ],
+        "description": "Folding cardboard stand that improves ergonomics and heat dissipation.",
+        "steps": [
+          "Draft template for weight support",
+          "Cut interlocking pieces",
+          "Test for stability",
+          "Package flat"
+        ],
+        "scaling": "Bulk orders for eco-conscious office spaces."
+      },
+      {
+        "product": "Structural Honeycomb Core",
+        "value": "₹550 per sheet",
+        "difficulty": "Hard",
+        "tools": [
+          "Cardboard Slitter",
+          "Adhesive Roller",
+          "Press"
+        ],
+        "description": "Industrial-strength structural cores for building lightweight, eco-friendly sandwich panels.",
+        "steps": [
+          "Slice cardboard into uniform strips",
+          "Apply adhesive in offset pattern",
+          "Expand into hexagonal honeycomb",
+          "Face with paper board"
+        ],
+        "scaling": "B2B supply for green furniture manufacturing."
+      },
+      {
+        "product": "Layered Structural Chair",
+        "value": "₹14,000 - ₹28,000",
+        "difficulty": "Hard",
+        "tools": [
+          "Industrial Cutter",
+          "Heavy-duty Wood Glue"
+        ],
+        "description": "Avant-garde furniture design utilizing the compressive strength of vertically layered cardboard.",
+        "steps": [
+          "Design chair silhouette",
+          "Cut 100+ identical cardboard profiles",
+          "Laminate profiles with glue",
+          "Face the edges with thick paper"
+        ],
+        "scaling": "Exhibition pieces for art galleries and designer offices."
+      },
+      {
+        "product": "Recycle Paper Bead Jewelry",
+        "value": "₹750 - ₹1,400 per set",
+        "difficulty": "Easy",
+        "tools": [
+          "Skewers",
+          "Varnish",
+          "Scissors"
+        ],
+        "description": "Vibrant, lightweight fashion accessories made from rolled recycled magazine pages.",
+        "steps": [
+          "Cut paper into triangles",
+          "Roll tight onto skewer with glue",
+          "Varnish for moisture protection",
+          "String into necklaces"
+        ],
+        "scaling": "Home-based business selling through local artisan fairs."
+      },
+      {
+        "product": "Precision Architectural Models",
+        "value": "₹18,000 - ₹45,000",
+        "difficulty": "Hard",
+        "tools": [
+          "Laser Cutter or X-Acto",
+          "Precision Glue"
+        ],
+        "description": "Professional scale models for architects using high-grade recycled gray-board.",
+        "steps": [
+          "Export CAD to vector",
+          "Precision cut components",
+          "Assemble structural shells",
+          "Add detailed landscape textures"
+        ],
+        "scaling": "Service-based model for architecture and urban planning firms."
+      },
+      {
+        "product": "Smart Cardboard Desk Lamp",
+        "value": "₹2,800 - ₹5,100",
+        "difficulty": "Medium",
+        "tools": [
+          "Glue Gun",
+          "LED Kit"
+        ],
+        "description": "Minimalist tech lighting using corrugated board for a unique warm light diffusion.",
+        "steps": [
+          "Design geometric lamp housing",
+          "Cut ventilation slits",
+          "Install low-heat LED kit",
+          "Assemble with interlocking tabs"
+        ],
+        "scaling": "Ideal for sustainable office supply retail."
+      },
+      {
+        "product": "Sound-Dampening Pulp Tiles",
+        "value": "₹370 per tile",
+        "difficulty": "Medium",
+        "tools": [
+          "Blender",
+          "Mesh Molds",
+          "Press"
+        ],
+        "description": "Textured acoustic panels made from paper pulp and natural binding agents.",
+        "steps": [
+          "Blend paper waste into slurry",
+          "Mix with natural starches",
+          "Press into textured molds",
+          "Solar dry and trim"
+        ],
+        "scaling": "Sales to creative studios and home recording setups."
+      },
+      {
+        "product": "Honeycomb Exhibition Booths",
+        "value": "₹45,000 - ₹1,20,000",
+        "difficulty": "Hard",
+        "tools": [
+          "CNC Router",
+          "Industrial Adhesive"
+        ],
+        "description": "Zero-waste, modular trade-show booths that are 100% recyclable.",
+        "steps": [
+          "Design interlocking honeycomb panels",
+          "CNC cut high-grade triple-wall board",
+          "Assemble with friction-fit joints",
+          "Flat-pack for shipping"
+        ],
+        "scaling": "Exhibition and event gear rentals."
+      },
+      {
+        "product": "Biodegradable Seed Starter Kits",
+        "value": "₹25 each",
+        "difficulty": "Easy",
+        "tools": [
+          "Egg Carton Mold",
+          "Compost"
+        ],
+        "description": "Low-cost garden starters that can be planted directly into the soil.",
+        "steps": [
+          "Shred paper into pulp",
+          "Press into egg-molds",
+          "Add organic nutrient mix",
+          "Pack with heirloom seeds"
+        ],
+        "scaling": "Partnership with urban nurseries and school districts."
+      }
+    ]
+  },
+  {
+    "id": "glass-waste",
+    "material": "Glass Bottles & Jars",
+    "keywords": [
+      "glass",
+      "bottle",
+      "jar",
+      "wine",
+      "beer",
+      "mirror"
+    ],
+    "category": "Glass",
+    "transformations": [
+      {
+        "product": "Sanded Sea Glass Jewelry",
+        "value": "₹3,500 - ₹9,000",
+        "difficulty": "Medium",
+        "tools": [
+          "Rock Tumbler",
+          "Jewelry Wire",
+          "Drill bits"
+        ],
+        "description": "Beautiful, frosty glass fragments turned into artisanal accessories.",
+        "steps": [
+          "Break bottles into shards (safely)",
+          "Tumble in rock tumbler for 5 days",
+          "Sort by color",
+          "Drill holes or wire wrap"
+        ],
+        "scaling": "E-commerce platform with focus on sustainable luxury."
+      },
+      {
+        "product": "Bespoke Terrazzo Coasters",
+        "value": "₹2,000 - ₹5,000",
+        "difficulty": "Hard",
+        "tools": [
+          "Concrete Mix",
+          "Glass Crusher",
+          "Polisher"
+        ],
+        "description": "Makers of premium coasters using recycled glass chips in a concrete matrix.",
+        "steps": [
+          "Crush glass into small chips",
+          "Mix with cement/resin",
+          "Pour into molds",
+          "Grind and polish to reveal glass"
+        ],
+        "scaling": "Custom bulk orders for restaurants and cafes."
+      },
+      {
+        "product": "Upcycled Glass Lamps",
+        "value": "₹4,500 - ₹12,000",
+        "difficulty": "Medium",
+        "tools": [
+          "Glass Drill Bit",
+          "Lamp Kit"
+        ],
+        "description": "Elegant table lamps using unique vintage bottles as the base.",
+        "steps": [
+          "Clean bottle",
+          "Drill hole near bottom back",
+          "Insert wiring kit",
+          "Add shade and bulb"
+        ],
+        "scaling": "Unique one-of-a-kind vintage collections."
+      },
+      {
+        "product": "Recycled Glass Countertops",
+        "value": "₹4,200 - ₹8,400 per sq.ft",
+        "difficulty": "Hard",
+        "tools": [
+          "Epoxy Resin",
+          "Glass Crusher",
+          "Industrial Sander"
+        ],
+        "description": "Luxurious, eco-friendly surfaces made from crushed glass embedded in a durable resin matrix.",
+        "steps": [
+          "Crush various colored glass bottles",
+          "Sort by size and color",
+          "Mix with high-clarity resin",
+          "Pour into large slabs",
+          "Sand and polish to high gloss"
+        ],
+        "scaling": "Contracting for sustainable kitchen and bath renovations."
+      },
+      {
+        "product": "Hydroponic Glass Grow-Tubes",
+        "value": "₹1,400 per unit",
+        "difficulty": "Medium",
+        "tools": [
+          "Glass Cutter",
+          "Flame Polisher"
+        ],
+        "description": "Minimalist vertical growing systems for herbs using cut and polished wine bottles.",
+        "steps": [
+          "Precision cut bottle bottom",
+          "Polish edges with torch",
+          "Install wicking system",
+          "Mount to vertical frame"
+        ],
+        "scaling": "Direct sales to urban gardening enthusiasts."
+      },
+      {
+        "product": "Designer Soap Dispensers",
+        "value": "₹930 - ₹1,850",
+        "difficulty": "Easy",
+        "tools": [
+          "Glass Drill",
+          "Pump Kit"
+        ],
+        "description": "High-end bathroom accessories using distinct whiskey or gin bottle silhouettes.",
+        "steps": [
+          "Deep clean bottle",
+          "Drill hole in metal or plastic cap",
+          "Install heavy-duty pump mechanism",
+          "Add weighted base"
+        ],
+        "scaling": "Wholesale to boutique hotels and eco-resorts."
+      },
+      {
+        "product": "Tuned Glass Wind Chimes",
+        "value": "₹2,350 - ₹4,200",
+        "difficulty": "Medium",
+        "tools": [
+          "Glass Saw",
+          "Fishing Line",
+          "Drill"
+        ],
+        "description": "Melodic outdoor decor made from precision-cut glass rings of different sizes.",
+        "steps": [
+          "Cut bottle into rings of varying heights",
+          "Polish edges",
+          "Drill small suspension holes",
+          "Tune by adjusting ring length"
+        ],
+        "scaling": "Sales to garden centers and zen-decor shops."
+      },
+      {
+        "product": "High-Efficiency Glass Filter Media",
+        "value": "₹85 per kg",
+        "difficulty": "Hard",
+        "tools": [
+          "Glass Crusher",
+          "Sieve Shaker"
+        ],
+        "description": "Replacing sand in pool and industrial filters with superior, recycled crushed glass.",
+        "steps": [
+          "Crush glass to specific grain sizes",
+          "Wash and remove labels",
+          "Sieve into precise grades",
+          "Heat treat to remove sharp edges"
+        ],
+        "scaling": "B2B supply to water treatment and pool maintenance firms."
+      },
+      {
+        "product": "Decorative Bottle-Brick Walls",
+        "value": "Project Based",
+        "difficulty": "Medium",
+        "tools": [
+          "Mortar",
+          "Glass Tape"
+        ],
+        "description": "Stunning stained-glass effect walls built by mortar-bonding glass bottles.",
+        "steps": [
+          "Tape two bottle bottoms together to create a brick",
+          "Lay in staggered rows with mortar",
+          "Expose bottoms for light diffusion",
+          "Clean surface carefully"
+        ],
+        "scaling": "Service-based modeling for eco-architecture and garden design."
+      },
+      {
+        "product": "Industrial Glass-Sand Blast Media",
+        "value": "₹120/kg",
+        "difficulty": "Medium",
+        "tools": [
+          "Impact Crusher",
+          "Sieve System"
+        ],
+        "description": "Eco-friendly abrasive for surface cleaning and preparation.",
+        "steps": [
+          "Crush glass to fine angular grains",
+          "Wash and remove contaminants",
+          "Grade by grit size",
+          "Test for surface etch consistency"
+        ],
+        "scaling": "B2B supply to auto-body shops and restoration firms."
+      },
+      {
+        "product": "Mosaic Glass-Slag Garden Boulders",
+        "value": "₹4,200 - ₹9,500",
+        "difficulty": "Hard",
+        "tools": [
+          "Kiln",
+          "Large Molds"
+        ],
+        "description": "Large-scale landscape features made from fused multi-colored glass scrap.",
+        "steps": [
+          "Pile varied glass chunks in boulder molds",
+          "Fire in large kiln until fused (slagging)",
+          "Aneal slowly to prevent crack",
+          "Polish top surfaces"
+        ],
+        "scaling": "High-end landscape design projects."
+      },
+      {
+        "product": "Recycled Glass Filtration Tiles",
+        "value": "₹1,850/sq.ft",
+        "difficulty": "Hard",
+        "tools": [
+          "Sintering Furnace",
+          "Molds"
+        ],
+        "description": "Porous glass tiles designed for sustainable drainage and water filtration.",
+        "steps": [
+          "Crush glass to uniform fine grain",
+          "Mold into tiles with natural flux",
+          "Fire until edges soften and bond (sintering)",
+          "Test for water permeability"
+        ],
+        "scaling": "Supply for green-roof and urban drainage infrastructure."
+      }
+    ]
+  },
+  {
+    "id": "aluminum-cans",
+    "material": "Aluminum & Tin Cans",
+    "keywords": [
+      "can",
+      "aluminum",
+      "tin",
+      "soda",
+      "beverage",
+      "foil",
+      "metal"
+    ],
+    "category": "Metal",
+    "transformations": [
+      {
+        "product": "Solar Beer Can Heater",
+        "value": "₹15,000 - ₹45,000",
+        "difficulty": "Hard",
+        "tools": [
+          "Drill",
+          "Matte Black Paint",
+          "Plexiglass"
+        ],
+        "description": "Passive solar heating system for small rooms or sheds using empty cans.",
+        "steps": [
+          "Clean 100+ cans",
+          "Drill top and bottom holes",
+          "Stack in rows and glue",
+          "Paint black and encase in glass box"
+        ],
+        "scaling": "Installs for rural off-grid homes and greenhouses."
+      },
+      {
+        "product": "Artisanal Lanterns",
+        "value": "₹1,500 - ₹3,500",
+        "difficulty": "Easy",
+        "tools": [
+          "Hammer",
+          "Nail",
+          "Tea lights"
+        ],
+        "description": "Pierced tin lanterns that create stunning light patterns.",
+        "steps": [
+          "Fill can with water and freeze (prevents denting)",
+          "Punch patterns with nail/hammer",
+          "Melt ice",
+          "Paint and add candle"
+        ],
+        "scaling": "Bulk supply to outdoor event planners and wedding decor."
+      },
+      {
+        "product": "Sand-Casting Metal Art",
+        "value": "Market Rate",
+        "difficulty": "Hard",
+        "tools": [
+          "Propane Forge",
+          "Sand Molds",
+          "Safety Gear"
+        ],
+        "description": "Melting aluminum cans into artistic sculptures or functional hardware.",
+        "steps": [
+          "Shred and clean cans",
+          "Melt in forge (660°C)",
+          "Skim dross",
+          "Pour into sand mold"
+        ],
+        "scaling": "Regional supply of recycled small parts or art."
+      },
+      {
+        "product": "Solar Hot Water Prototype",
+        "value": "₹5,600 per hub",
+        "difficulty": "Hard",
+        "tools": [
+          "Soldering Iron",
+          "Thermal Paste",
+          "Insulation"
+        ],
+        "description": "Efficient water pre-heating system using the high thermal conductivity of aluminum cans.",
+        "steps": [
+          "Remove can tops and bottoms",
+          "Solder into continuous pipes",
+          "Mount inside insulated box",
+          "Paint matte black for absorption"
+        ],
+        "scaling": "Supply to eco-villages and low-cost housing projects."
+      },
+      {
+        "product": "Precision Soldering Station",
+        "value": "₹1,400 per unit",
+        "difficulty": "Easy",
+        "tools": [
+          "Steel Wool",
+          "Metal Glue"
+        ],
+        "description": "Durable, heat-resistant workbench organizer for electronics hobbyists.",
+        "steps": [
+          "Clean and sand can edges",
+          "Add weighted base",
+          "Glue dividers using can strips",
+          "Insert soldering iron rest"
+        ],
+        "scaling": "Sales to maker-spaces and school stem labs."
+      },
+      {
+        "product": "Metal Roof Shingles (Prototype)",
+        "value": "₹180 per sq.ft",
+        "difficulty": "Medium",
+        "tools": [
+          "Tinner Snips",
+          "Bending Jig"
+        ],
+        "description": "Ultra-lightweight, rust-resistant roofing material made from flattened aluminum cans.",
+        "steps": [
+          "Cut cans into flat sheets",
+          "Pattern stamp for texture and strength",
+          "Fold edges for interlocking",
+          "Install with aluminum nails"
+        ],
+        "scaling": "Sustainable building material supply for coastal regions."
+      },
+      {
+        "product": "Wind-Powered Garden Aerators",
+        "value": "₹3,250 per set",
+        "difficulty": "Medium",
+        "tools": [
+          "Precision Knife",
+          "Bearings"
+        ],
+        "description": "Motion-based garden art that also helps keep birds away from crops.",
+        "steps": [
+          "Slice can vertically into vanes",
+          "Twist vanes to catch wind",
+          "Mount on low-friction bearing",
+          "Paint with reflective colors"
+        ],
+        "scaling": "Ideal for agricultural supply stores and garden boutiques."
+      },
+      {
+        "product": "High-Efficiency Hobo Stove",
+        "value": "₹750 - ₹1,200",
+        "difficulty": "Easy",
+        "tools": [
+          "Punch tool",
+          "Steel mesh"
+        ],
+        "description": "Lightweight, portable camping stove designed for high-oxygen wood burning.",
+        "steps": [
+          "Punch ventilation holes in pattern",
+          "Insert fuel mesh bridge",
+          "Test burn for efficiency",
+          "Add foldable pot supports"
+        ],
+        "scaling": "Bulk sales to outdoor adventure and trekking groups."
+      },
+      {
+        "product": "Bespoke Metal Relief Art",
+        "value": "₹2,800 - ₹7,500",
+        "difficulty": "Easy",
+        "tools": [
+          "Embossing Stylus",
+          "Soft pad"
+        ],
+        "description": "Intricate, three-dimensional wall art created by embossing aluminum can sheets.",
+        "steps": [
+          "Flatten cans into clean sheets",
+          "Trace design on reverse",
+          "Emboss with stylus to create depth",
+          "Mount on wooden backing"
+        ],
+        "scaling": "Interior decor suppliers for sustainable office spaces."
+      },
+      {
+        "product": "Emergency Aluminum Shelter Kit",
+        "value": "Project-based",
+        "difficulty": "Hard",
+        "tools": [
+          "Crimper",
+          "Rivet Gun"
+        ],
+        "description": "Ultra-lightweight, modular structural components for disaster relief using recycled aluminum.",
+        "steps": [
+          "Form cans into structural 'struts'",
+          "Rivet together for strength",
+          "Assemble folding frame",
+          "Face with reflective sheets"
+        ],
+        "scaling": "Collaborate with NGOs for disaster preparedness."
+      },
+      {
+        "product": "High-Efficiency Beverage Insulation",
+        "value": "₹450/set",
+        "difficulty": "Easy",
+        "tools": [
+          "Foam Scrap",
+          "Adhesive"
+        ],
+        "description": "Using aluminum can walls as a thermal barrier for keeping drinks cold.",
+        "steps": [
+          "Cut cans into sleeve guards",
+          "Line with upcycled foam",
+          "Emboss with custom branding",
+          "Test thermal retention"
+        ],
+        "scaling": "Low-cost promotional items for outdoor festivals."
+      },
+      {
+        "product": "Geometric Metal Siding",
+        "value": "₹1,150/sq.m",
+        "difficulty": "Medium",
+        "tools": [
+          "Pattern Press",
+          "Punch"
+        ],
+        "description": "Artistic, weather-resistant wall cladding for modern exterior design.",
+        "steps": [
+          "Clean and flatten cans",
+          "Punch diamond or hexagonal patterns",
+          "Lock edges for water-shedding",
+          "Anodize for color"
+        ],
+        "scaling": "Supply for boutique architecture and tiny-home builders."
+      }
+    ]
+  },
+  {
+    "id": "old-furniture",
+    "material": "Old Furniture / Wood Scraps",
+    "keywords": [
+      "furniture",
+      "chair",
+      "table",
+      "cabinet",
+      "wood",
+      "scraps",
+      "timber"
+    ],
+    "category": "Wood",
+    "transformations": [
+      {
+        "product": "Reclaimed Wood Accent Wall",
+        "value": "₹800/sq.ft",
+        "difficulty": "Medium",
+        "tools": [
+          "Mitre Saw",
+          "Brad Nailer",
+          "Level"
+        ],
+        "description": "Transforming broken furniture into high-texture wall features.",
+        "steps": [
+          "Deconstruct old pieces",
+          "Plane and sand boards",
+          "Apply varied stains",
+          "Mount to wall in patterns"
+        ],
+        "scaling": "Interior design service for corporate offices and restaurants."
+      },
+      {
+        "product": "Mixed-Material Planters",
+        "value": "₹4,000 - ₹9,000",
+        "difficulty": "Easy",
+        "tools": [
+          "Saw",
+          "Waterproof Liner"
+        ],
+        "description": "Using furniture legs and panels to create elevated urban planters.",
+        "steps": [
+          "Construct box from wood panels",
+          "Attach table legs",
+          "Apply outdoor sealant",
+          "Add plastic liner"
+        ],
+        "scaling": "Garden center partnership for urban gardening kits."
+      },
+      {
+        "product": "Modular Box Shelving",
+        "value": "₹8,400 - ₹18,000",
+        "difficulty": "Medium",
+        "tools": [
+          "Table Saw",
+          "Wood Screws"
+        ],
+        "description": "Functional, modern storage cubes made from deconstructed cabinets.",
+        "steps": [
+          "Clean panels",
+          "Cut to consistent dimensions",
+          "Form interlocking boxes",
+          "Sand and paint with bold colors"
+        ],
+        "scaling": "Sales to urban apartments and co-working spaces."
+      },
+      {
+        "product": "Repurposed Mirror Frames",
+        "value": "₹3,250 - ₹7,500",
+        "difficulty": "Easy",
+        "tools": [
+          "Wood Glue",
+          "Hand Saw"
+        ],
+        "description": "Artisan mirror frames using decorative trim and legs from antique furniture.",
+        "steps": [
+          "Collect decorative wood scraps",
+          "Mitre cut corners",
+          "Assemble around standard mirror",
+          "Apply distress finish"
+        ],
+        "scaling": "Local craft market focus."
+      },
+      {
+        "product": "Slatted Wood Bath Mat",
+        "value": "₹2,100 per unit",
+        "difficulty": "Easy",
+        "tools": [
+          "Sander",
+          "Marine Varnish"
+        ],
+        "description": "Eco-friendly, slip-resistant bathroom mats from solid wood scraps.",
+        "steps": [
+          "Slice wood into even slats",
+          "Drill holes for connecting rope",
+          "Marine-grade sealant for water resistance",
+          "Thread with nylon cord"
+        ],
+        "scaling": "Boutique bathroom retail."
+      },
+      {
+        "product": "Urban Tool Organizer",
+        "value": "₹1,400 - ₹3,100",
+        "difficulty": "Easy",
+        "tools": [
+          "Hammer",
+          "Nails"
+        ],
+        "description": "Sturdy desktop or workshop organizers from miscellaneous furniture bits.",
+        "steps": [
+          "Build small tray from drawer sides",
+          "Insert dividers made from panel scraps",
+          "Add carry handle"
+        ],
+        "scaling": "Educational workshop projects."
+      },
+      {
+        "product": "Bespoke Birdhouse Hub",
+        "value": "₹1,150 per set",
+        "difficulty": "Easy",
+        "tools": [
+          "Jigsaw",
+          "Exterior Glue"
+        ],
+        "description": "Functional garden art utilizing old wood panels.",
+        "steps": [
+          "Cut profile for birdhouse",
+          "Drill entry hole",
+          "Assemble and paint in vibrant eco-safe colors"
+        ],
+        "scaling": "Bulk orders for community garden initiatives."
+      },
+      {
+        "product": "Industrial Workbench Stool",
+        "value": "₹4,200 - ₹8,400",
+        "difficulty": "Medium",
+        "tools": [
+          "Drill",
+          "Heavy Duty Screws"
+        ],
+        "description": "Robust, high-capacity stools for creative workshops.",
+        "steps": [
+          "Build a heavy-duty reinforced frame",
+          "Mount table-leg supports",
+          "Finish with industrial wax"
+        ],
+        "scaling": "B2B sales to regional makerspaces."
+      },
+      {
+        "product": "Rustic Tablet Stand",
+        "value": "₹930 - ₹2,100",
+        "difficulty": "Easy",
+        "tools": [
+          "Saw",
+          "Sandpaper"
+        ],
+        "description": "Minimalist stands using furniture trim or leg sections.",
+        "steps": [
+          "Precision cut slot for tablet",
+          "Angle for ergonomic view",
+          "Polish wood grain",
+          "Add non-slip base"
+        ],
+        "scaling": "Online artisan shops."
+      },
+      {
+        "product": "Floating Cabinet Shelves",
+        "value": "₹4,500 per unit",
+        "difficulty": "Medium",
+        "tools": [
+          "Internal Brackets",
+          "Drill"
+        ],
+        "description": "Clean, hidden-mount shelving from old mahogany or teak furniture.",
+        "steps": [
+          "Dismantle thick cabinet panels",
+          "Fine sand and refinish",
+          "Route slot for brackets",
+          "Install"
+        ],
+        "scaling": "Custom home renovation services."
+      },
+      {
+        "product": "Pet Feeding Station",
+        "value": "₹1,850 - ₹3,600",
+        "difficulty": "Easy",
+        "tools": [
+          "Hole Saw",
+          "Sander"
+        ],
+        "description": "Elevated dining for pets using small tables or drawer units.",
+        "steps": [
+          "Cut holes for stainless steel bowls",
+          "Reinforce top",
+          "Shorten legs if needed",
+          "Paint and seal"
+        ],
+        "scaling": "Local boutique pet stores."
+      },
+      {
+        "product": "Rustic Firewood Rack",
+        "value": "₹3,400 per rack",
+        "difficulty": "Easy",
+        "tools": [
+          "Drill",
+          "Weather Treatment"
+        ],
+        "description": "Durable, high-capacity wood storage for garden hearths.",
+        "steps": [
+          "Assemble heavy frame from wood beams",
+          "Elevate base from ground",
+          "Apply dark weather stain"
+        ],
+        "scaling": "Winter season seasonal sales."
+      }
+    ]
+  },
+  {
+    "id": "soft-plastics",
+    "material": "Plastic Film & Bags",
+    "keywords": [
+      "bag",
+      "wrapper",
+      "bubble wrap",
+      "film",
+      "grocery",
+      "polythene"
+    ],
+    "category": "Plastic",
+    "transformations": [
+      {
+        "product": "Fused Plastic Fabrics",
+        "value": "₹1,200 - ₹2,800",
+        "difficulty": "Easy",
+        "tools": [
+          "Iron",
+          "Parchment Paper"
+        ],
+        "description": "Creating durable, waterproof material for wallets and bags by fusing plastic layers.",
+        "steps": [
+          "Layer plastic bags between parchment paper",
+          "Iron on medium heat until fused",
+          "Cut and sew into products"
+        ],
+        "scaling": "Workshop series on eco-crafting and online Etsy shop."
+      },
+      {
+        "product": "Recycled Plastic Decking",
+        "value": "₹450/board",
+        "difficulty": "Hard",
+        "tools": [
+          "Shredder",
+          "Compression Mold"
+        ],
+        "description": "Commercial-grade outdoor boards made from compressed film waste.",
+        "steps": [
+          "Shred film into small bits",
+          "Heat and compress in long molds",
+          "Cool and trim",
+          "Test for load bearing"
+        ],
+        "scaling": "B2B supply for sustainable landscaping and construction."
+      },
+      {
+        "product": "Artisan Woven Eco-Mats",
+        "value": "₹1,400 - ₹3,600",
+        "difficulty": "Medium",
+        "tools": [
+          "Table Loom (Manual)",
+          "Plastic Shredder"
+        ],
+        "description": "Highly durable, colorful outdoor mats woven from plastic bag 'yarn'.",
+        "steps": [
+          "Cut plastic bags into long loops",
+          "Spin into thick 'plarn' (plastic yarn)",
+          "Weave on manual looms",
+          "Seal edges with heat"
+        ],
+        "scaling": "Home-based weaving collectives for rural women empowerment."
+      },
+      {
+        "product": "Designer Plastic Sheets",
+        "value": "₹1,850 per sheet",
+        "difficulty": "Easy",
+        "tools": [
+          "Heat Press",
+          "Parchment Paper"
+        ],
+        "description": "Beautiful, high-texture material for luxury eco-fashion items.",
+        "steps": [
+          "Layer colorful HDPE bits between film",
+          "Apply controlled heat and pressure",
+          "Cool under weight",
+          "Trim edges"
+        ],
+        "scaling": "Sales to boutique designers and craft shops."
+      },
+      {
+        "product": "Interlocking Plastic Bricks",
+        "value": "₹45 per brick",
+        "difficulty": "Hard",
+        "tools": [
+          "Injection Mold",
+          "Plastics Shredder"
+        ],
+        "description": "Durable, moisture-proof building blocks for secondary structures.",
+        "steps": [
+          "Shred soft plastic into uniform grain",
+          "Melt and inject into brick molds",
+          "Water-cool for precision",
+          "Test for compression strength"
+        ],
+        "scaling": "Collaboration with sustainable urban housing projects."
+      },
+      {
+        "product": "Industrial Drainage Sleeves",
+        "value": "₹280 per meter",
+        "difficulty": "Medium",
+        "tools": [
+          "Extruder",
+          "Molds"
+        ],
+        "description": "Cost-effective, non-corrosive drainage solutions for agricultural use.",
+        "steps": [
+          "Melt assorted plastic film waste",
+          "Extrude into thick-walled tubing",
+          "Perforate for drainage",
+          "Coil for shipping"
+        ],
+        "scaling": "Direct supply to rural agricultural co-operatives."
+      },
+      {
+        "product": "Sustainable Pavement Markers",
+        "value": "₹120 per unit",
+        "difficulty": "Medium",
+        "tools": [
+          "Compressive Press",
+          "Reflective Beads"
+        ],
+        "description": "Highly visible, indestructible road markers made from 100% recycled film.",
+        "steps": [
+          "Shred and fuse plastic layers",
+          "Press into domed molds",
+          "Inlay glass reflective beads while hot",
+          "Cool and anchor"
+        ],
+        "scaling": "Government contracting for rural road development."
+      },
+      {
+        "product": "Weatherproof Cable Sleeves",
+        "value": "₹180 per meter",
+        "difficulty": "Medium",
+        "tools": [
+          "Continuous Extruder"
+        ],
+        "description": "Protective covering for outdoor electrical and data cabling.",
+        "steps": [
+          "Filter and melt plastic waste",
+          "Extrude into flexible sleeves",
+          "Test for UV resistance",
+          "Spool"
+        ],
+        "scaling": "B2B supply to telecom and power infrastructure firms."
+      },
+      {
+        "product": "Protective Garden Knee-Pads",
+        "value": "₹450 per pair",
+        "difficulty": "Easy",
+        "tools": [
+          "Heat Gun",
+          "Straps"
+        ],
+        "description": "Comfortable, waterproof knee protection for gardeners and workshop use.",
+        "steps": [
+          "Heat-mold thick fused plastic layers",
+          "Shape to knee contour",
+          "Punch strap holes",
+          "Add recycled foam lining"
+        ],
+        "scaling": "Sales through nursery centers and DIY hardware stores."
+      },
+      {
+        "product": "Heavy-Duty Trash Sacks (Premium)",
+        "value": "₹140 per roll",
+        "difficulty": "Medium",
+        "tools": [
+          "Film Blower"
+        ],
+        "description": "Ultra-thick, puncture-resistant garbage bags from industrial film waste.",
+        "steps": [
+          "Re-pelletize plastic waste",
+          "Blow high-gauge film",
+          "Heat seal bottoms",
+          "Perforate and roll"
+        ],
+        "scaling": "Commercial supply for hospitality and janitorial services."
+      },
+      {
+        "product": "Signboard Mounting Brackets",
+        "value": "₹370 per set",
+        "difficulty": "Hard",
+        "tools": [
+          "Precision Mold",
+          "Injection System"
+        ],
+        "description": "UV-resistant, non-rusting brackets for outdoor signage.",
+        "steps": [
+          "Inject fused plastic into specialized brackets",
+          "Reinforce with glass-fiber scrap",
+          "Verify load capacity",
+          "Ship"
+        ],
+        "scaling": "Supply to advertising and municipal street-sign firms."
+      },
+      {
+        "product": "Eco-Friendly Packing Wraps",
+        "value": "₹450 per roll",
+        "difficulty": "Easy",
+        "tools": [
+          "Film Slicer"
+        ],
+        "description": "Clean, repurposed plastic film for protecting furniture during move.",
+        "steps": [
+          "Wash and sanitize various film waste",
+          "Laminate into thick wrapping layers",
+          "Trim and roll onto cardboard cores"
+        ],
+        "scaling": "Supply to local moving and logistics companies."
+      }
+    ]
+  },
+  {
+    "id": "specialized-organics",
+    "material": "Coffee Grounds & Eggshells",
+    "keywords": [
+      "coffee",
+      "bean",
+      "grounds",
+      "eggshell",
+      "egg",
+      "tea"
+    ],
+    "category": "Organic",
+    "transformations": [
+      {
+        "product": "Natural Exfoliating Scrub",
+        "value": "₹800 - ₹1,500",
+        "difficulty": "Easy",
+        "tools": [
+          "Blender",
+          "Glass Jars"
+        ],
+        "description": "Premium skincare products using antioxidant-rich coffee remnants.",
+        "steps": [
+          "Dry coffee grounds thoroughly",
+          "Mix with coconut oil and essential oils",
+          "Pack in sterilized jars"
+        ],
+        "scaling": "Subscriptions for local spas and organic markets."
+      },
+      {
+        "product": "Calcium-Rich Fertilizer Pellets",
+        "value": "₹400/bag",
+        "difficulty": "Easy",
+        "tools": [
+          "Grinder"
+        ],
+        "description": "Superior garden supplement made from crushed eggshells.",
+        "steps": [
+          "Wash and bake eggshells",
+          "Grind into fine powder",
+          "Mix with compost",
+          "Package for resale"
+        ],
+        "scaling": "Bulk supply to urban garden communities."
+      },
+      {
+        "product": "Gourmet Mushroom Grow-Kits",
+        "value": "₹1,400 - ₹3,250",
+        "difficulty": "Medium",
+        "tools": [
+          "Sterilizer",
+          "Mycelium Spores"
+        ],
+        "description": "High-yield oyster mushroom kits using spent coffee grounds as a nitrogen-rich substrate.",
+        "steps": [
+          "Collect and pasteurize grounds",
+          "Inoculate with mushroom spores",
+          "Pack in breathable grow-bags",
+          "Maintain humidity"
+        ],
+        "scaling": "Direct-to-consumer online sales and local farmers markets."
+      },
+      {
+        "product": "Bio-Char Soil Amendment",
+        "value": "₹280/kg",
+        "difficulty": "Hard",
+        "tools": [
+          "Pyrolysis Kiln"
+        ],
+        "description": "Premium carbon-sequestering soil additive made from charred organic waste.",
+        "steps": [
+          "Dry coffee and nut-shell waste",
+          "Pyrolyze in low-oxygen kiln",
+          "Crush into fine granules",
+          "Activate with nutrient solution"
+        ],
+        "scaling": "Sales to organic agriculture and forest restoration projects."
+      },
+      {
+        "product": "Essential Oil Distillation",
+        "value": "₹4,200 per 50ml",
+        "difficulty": "Hard",
+        "tools": [
+          "Steam Distiller",
+          "Glass Vials"
+        ],
+        "description": "Extracting high-purity citrus oils from discarded fruit peels.",
+        "steps": [
+          "Shred fresh citrus peels",
+          "Steam distill to extract oils",
+          "Separate and filter",
+          "Bottle and brand"
+        ],
+        "scaling": "Boutique fragrance and aromatherapy market."
+      },
+      {
+        "product": "Fruit Leather Packaging",
+        "value": "₹180 per unit",
+        "difficulty": "Medium",
+        "tools": [
+          "Dehydrator",
+          "Blender"
+        ],
+        "description": "Edible or biodegradable protective wraps made from surplus fruit pulp.",
+        "steps": [
+          "Puree fruit waste",
+          "Spread thin on dehydrator sheets",
+          "Dry at low temp",
+          "Cut and fold into shapes"
+        ],
+        "scaling": "Eco-friendly food packaging solutions for artisanal brands."
+      },
+      {
+        "product": "Bokashi Liquid Fertilizer",
+        "value": "₹930 per gallon",
+        "difficulty": "Easy",
+        "tools": [
+          "Bokashi Bucket",
+          "EM Starters"
+        ],
+        "description": "Highly concentrated nutrient tea produced via anaerobic fermentation of food scraps.",
+        "steps": [
+          "Layer scraps with EM bran in airtight bucket",
+          "Ferment for 2 weeks",
+          "Drain liquid 'tea'",
+          "Dilute for garden use"
+        ],
+        "scaling": "Subscription service for home gardeners."
+      },
+      {
+        "product": "Natural Textile Dyes",
+        "value": "₹2,350/kg",
+        "difficulty": "Easy",
+        "tools": [
+          "Boiling Pot",
+          "Mordants"
+        ],
+        "description": "Vibrant, non-toxic dyes extracted from onion skins, avocado pits, and coffee.",
+        "steps": [
+          "Boil organic waste in water",
+          "Add natural mordant (salt/vinegar)",
+          "Strain and use on natural fibers"
+        ],
+        "scaling": "Sales to eco-conscious textile artists and hobbyists."
+      },
+      {
+        "product": "Dried Peel Fire-Starters",
+        "value": "₹450 per pack",
+        "difficulty": "Easy",
+        "tools": [
+          "Dehydrator"
+        ],
+        "description": "High-fragrance, clean-burning fire starters for hearths and camps.",
+        "steps": [
+          "Dehydrate citrus and apple peels",
+          "Bundle with twine and pine-cones",
+          "Eco-safe wax dip (optional)"
+        ],
+        "scaling": "Seasonal sales through camping and home-goods stores."
+      },
+      {
+        "product": "Bio-Plastic Cutlery (Prototype)",
+        "value": "₹25 per set",
+        "difficulty": "Hard",
+        "tools": [
+          "Precision Mold",
+          "Binding Agent"
+        ],
+        "description": "Compostable single-use items made from compressed organic fibers and starch.",
+        "steps": [
+          "Grind organic waste into fine fiber",
+          "Mix with natural starch binder",
+          "Heat-mold into utensils",
+          "Cure and seal"
+        ],
+        "scaling": "Bulk supply for eco-events and festivals."
+      },
+      {
+        "product": "Natural Citrus Solvent",
+        "value": "₹1,400 per liter",
+        "difficulty": "Medium",
+        "tools": [
+          "Maceration Vessel"
+        ],
+        "description": "Powerful, eco-friendly degreaser derived from orange and lemon d-limonene.",
+        "steps": [
+          "Soak citrus peels in vinegar for 3 weeks",
+          "Strain and concentrate",
+          "Formula adjustment for surface safety"
+        ],
+        "scaling": "Commercial supply for eco-cleaning services."
+      },
+      {
+        "product": "Calcium-Rich Feed Supplement",
+        "value": "₹230/kg",
+        "difficulty": "Easy",
+        "tools": [
+          "Grinder",
+          "Oven"
+        ],
+        "description": "Industrial-grade calcium boost for poultry and livestock using eggshell waste.",
+        "steps": [
+          "Sanitize eggshells in oven",
+          "Grind into ultra-fine powder",
+          "Verify nutrient profile",
+          "Package bulk"
+        ],
+        "scaling": "B2B supply to sustainable regional farms."
+      }
+    ]
+  },
+  {
+    "id": "rubber",
+    "material": "Old Tires",
+    "keywords": [
+      "tire",
+      "rubber",
+      "wheel",
+      "car",
+      "auto"
+    ],
+    "category": "Rubber",
+    "transformations": [
+      {
+        "product": "Artisanal Ottoman",
+        "value": "₹5,600 - ₹10,250",
+        "difficulty": "Medium",
+        "tools": [
+          "Jute Rope",
+          "Hot Glue",
+          "Wooden Base"
+        ],
+        "description": "A stylish, rustic seating piece wrapped in high-quality nautic rope.",
+        "steps": [
+          "Wash tire",
+          "Fix wooden base and top",
+          "Wrap rope around tire using hot glue",
+          "Add feet/stand"
+        ],
+        "scaling": "Partner with garages for steady tire supply and sell through interior stores.",
+        "image": "/src/assets/products/tire_ottoman.png"
+      },
+      {
+        "product": "Sustainable Playground Mulch",
+        "value": "₹1,400 per bag",
+        "difficulty": "Hard",
+        "tools": [
+          "Tire Shredder",
+          "Magnet (for wire removal)"
+        ],
+        "description": "Safety-rated rubber mulch for playgrounds and gardens.",
+        "steps": [
+          "Mechanical shredding",
+          "Magnetic wire separation",
+          "Coloring with non-toxic dye",
+          "Bagging for sale"
+        ],
+        "scaling": "Commercial supply to municipal parks departments."
+      },
+      {
+        "product": "Rugged Outdoor Planter",
+        "value": "₹2,350 - ₹3,750",
+        "difficulty": "Easy",
+        "tools": [
+          "Spray Paint",
+          "Drill"
+        ],
+        "description": "A durable, stackable planter for heavy-duty landscaping.",
+        "steps": [
+          "Clean tire surface",
+          "Apply outdoor primer",
+          "Spray paint high-contrast colors",
+          "Punch drainage holes"
+        ],
+        "scaling": "Community garden service for urban centers."
+      },
+      {
+        "product": "Indestructible Footwear Soles",
+        "value": "Varies",
+        "difficulty": "Hard",
+        "tools": [
+          "Precision Cutter",
+          "Rubber Glue"
+        ],
+        "description": "Using high-grip tread for premium recycled boots and sandals.",
+        "steps": [
+          "Identify best tread patterns",
+          "Cut custom sole shapes",
+          "Bond to canvas or leather tops"
+        ],
+        "scaling": "Niche eco-fashion footwear brand."
+      },
+      {
+        "product": "Industrial Barrier Bumpers",
+        "value": "₹930 per unit",
+        "difficulty": "Easy",
+        "tools": [
+          "Heavy Duty Drill",
+          "Bolts"
+        ],
+        "description": "Protective buffers for docks, warehouses, and parking lots.",
+        "steps": [
+          "Source uniform tires",
+          "Drill mounting holes",
+          "Direct bolt to surfaces",
+          "Test impact"
+        ],
+        "scaling": "Sales to construction and logistics firms."
+      },
+      {
+        "product": "Artistic Playground Climber",
+        "value": "₹93,000+ (Project based)",
+        "difficulty": "Hard",
+        "tools": [
+          "Steel Cables",
+          "Hardware"
+        ],
+        "description": "Complex, multi-tire sculptural climbing frames for public parks.",
+        "steps": [
+          "Design structural blueprint",
+          "Build heavy-duty frame",
+          "Secure tires with industrial cables",
+          "Install safely"
+        ],
+        "scaling": "B2G (Business-to-Government) play space design consultancies."
+      },
+      {
+        "product": "Anti-Vibration Industrial Pads",
+        "value": "₹1,850 - ₹4,200",
+        "difficulty": "Medium",
+        "tools": [
+          "Heavy Duty Slicer",
+          "Adhesive"
+        ],
+        "description": "High-durability dampening layers for heavy machinery and generators.",
+        "steps": [
+          "Cut tire sidewalls into thick squares",
+          "Laminate into multi-density pads",
+          "Standardize for industrial loads"
+        ],
+        "scaling": "Supply to regional manufacturing hubs."
+      },
+      {
+        "product": "Recycled Footwear Soles",
+        "value": "₹2,350 per pair",
+        "difficulty": "Hard",
+        "tools": [
+          "Precision Router",
+          "Industrial Glue"
+        ],
+        "description": "Using high-grip tire tread for extreme-durability adventure sandals.",
+        "steps": [
+          "Identify premium tread patterns",
+          "Route into custom foot silhouettes",
+          "Finish edges",
+          "Bond to fabric tops"
+        ],
+        "scaling": "Boutique eco-fashion brand startups."
+      },
+      {
+        "product": "Protective Dock Bumpers",
+        "value": "₹5,600 each",
+        "difficulty": "Easy",
+        "tools": [
+          "Heavy Chains",
+          "Drill"
+        ],
+        "description": "Marine-grade impact protection for boat docks and canals.",
+        "steps": [
+          "Drill large-bore holes through center",
+          "String with heavy-duty galvanized chain",
+          "Anchor to dock piles"
+        ],
+        "scaling": "Contracts with marina and port authorities."
+      },
+      {
+        "product": "Geometric Rubber Wall Cladding",
+        "value": "₹1,200/sq.ft",
+        "difficulty": "Hard",
+        "tools": [
+          "Laser Cutter or Water Jet"
+        ],
+        "description": "Aesthetic, sound-proofing wall tiles with a high-end industrial look.",
+        "steps": [
+          "Slice tire rubber into thin sheets",
+          "Precision cut geometric patterns",
+          "Apply adhesive backing",
+          "Mount"
+        ],
+        "scaling": "Interior decor for music studios and modern offices."
+      },
+      {
+        "product": "Anti-Slip Outdoor Stairs",
+        "value": "₹450 per step",
+        "difficulty": "Easy",
+        "tools": [
+          "Staple Gun",
+          "Adhesive"
+        ],
+        "description": "Durable tread covering for wooden outdoor stairs and ramps.",
+        "steps": [
+          "Cut tire tread to step dimensions",
+          "Fasten with industrial staples",
+          "Apply weather-proof adhesive"
+        ],
+        "scaling": "Safety equipment supply for construction firms."
+      },
+      {
+        "product": "Heavy-Duty Playground Slabs",
+        "value": "₹1,150 per sq.m",
+        "difficulty": "Hard",
+        "tools": [
+          "Rubber Press",
+          "Binder"
+        ],
+        "description": "Shock-absorbent safety flooring for public parks and gyms.",
+        "steps": [
+          "Shred tire rubber into crumb",
+          "Mix with polyurethane binder",
+          "Press into large uniform slabs",
+          "Solar cure"
+        ],
+        "scaling": "Muncipal supply for park development."
+      }
+    ]
+  },
+  {
+    "id": "e-waste",
+    "material": "Circuit Boards / E-Waste",
+    "keywords": [
+      "circuit",
+      "board",
+      "computer",
+      "phone",
+      "electronics",
+      "chip"
+    ],
+    "category": "E-Waste",
+    "transformations": [
+      {
+        "product": "Cyberpunk Resin Art",
+        "value": "₹7,450 - ₹18,650",
+        "difficulty": "Hard",
+        "tools": [
+          "Epoxy Resin",
+          "Mold",
+          "LED Kit"
+        ],
+        "description": "Futuristic desktop displays preserving complex circuitry in clear resin.",
+        "steps": [
+          "Dismantle electronics",
+          "Select aesthetic board segments",
+          "Pour resin in layers",
+          "Cure and sand smooth",
+          "Polish to high-gloss"
+        ],
+        "scaling": "High-end art gallery sales and tech-influencer custom builds."
+      },
+      {
+        "product": "Precious Metal Recovery",
+        "value": "Market Rate",
+        "difficulty": "Hard",
+        "tools": [
+          "Chemical Reagents",
+          "Safety Gear",
+          "Crucible"
+        ],
+        "description": "Extracting gold, silver, and copper from high-grade obsolete boards.",
+        "steps": [
+          "Crush boards into material",
+          "Chemical leaching (Eco-friendly methods preferred)",
+          "Precipitation of metals",
+          "Refinement in crucible"
+        ],
+        "scaling": "Regional urban mining and metal refinement scaling."
+      },
+      {
+        "product": "Upcycled PCB Jewelry",
+        "value": "₹2,350 - ₹7,000",
+        "difficulty": "Medium",
+        "tools": [
+          "Dremel Tool",
+          "Jewelry Findings",
+          "Clear Coat"
+        ],
+        "description": "Aesthetic earrings and necklaces using intricate copper traces.",
+        "steps": [
+          "Identify beautiful circuits",
+          "Cut with precision tool",
+          "Sand edges to smooth",
+          "Seal with high-quality resin",
+          "Attach silver hooks"
+        ],
+        "scaling": "E-commerce niche brand catering to tech enthusiasts."
+      },
+      {
+        "product": "Geek-Chic Tech Wallet",
+        "value": "₹3,250 - ₹5,600",
+        "difficulty": "Medium",
+        "tools": [
+          "Leather Glue",
+          "Fine Needle"
+        ],
+        "description": "A wallet exterior made from flexible circuit ribbon materials.",
+        "steps": [
+          "Identify flexible PCB ribbon",
+          "Measure and cut panels",
+          "Glue to backing material",
+          "Assemble wallet pockets"
+        ],
+        "scaling": "Customization options for specific vintage consoles."
+      },
+      {
+        "product": "Circuit Board Clock",
+        "value": "₹4,200 - ₹7,900",
+        "difficulty": "Easy",
+        "tools": [
+          "Drill",
+          "Clock Movement Kit"
+        ],
+        "description": "A minimalist, functional tech-wall piece.",
+        "steps": [
+          "Dismantle large motherboard",
+          "Clean thoroughly",
+          "Drill center hole",
+          "Install clock movement",
+          "Add battery and hands"
+        ],
+        "scaling": "Office decor supply for IT companies."
+      },
+      {
+        "product": "Educational Logic Toy",
+        "value": "₹1,400 - ₹2,800",
+        "difficulty": "Medium",
+        "tools": [
+          "Soldering Iron",
+          "Lamps/Buzzers"
+        ],
+        "description": "Teaching children how circuits flow using repurposed board parts.",
+        "steps": [
+          "Identify safe, non-toxic components",
+          "Solder indicator lights to power rails",
+          "Encapsulate for safety",
+          "Create experiment guide"
+        ],
+        "scaling": "Partnership with educational supply firms."
+      },
+      {
+        "product": "Custom PCB Keycaps",
+        "value": "₹3,400 per set",
+        "difficulty": "Hard",
+        "tools": [
+          "Precision Saw",
+          "Resin Casting Kit"
+        ],
+        "description": "Mechanical keyboard keycaps with authentic circuit board inlays.",
+        "steps": [
+          "Cut PCB into 1u squares",
+          "Place in keycap molds",
+          "Cast in clear epoxy",
+          "Post-process and polish"
+        ],
+        "scaling": "Sales to enthusiasts in the custom keyboard community."
+      },
+      {
+        "product": "Smart Mirror Backing",
+        "value": "₹11,150+",
+        "difficulty": "Hard",
+        "tools": [
+          "Glass Cutter",
+          "Two-way Mirror Film"
+        ],
+        "description": "Using tech skeletons to house Raspberry Pi driven smart mirrors.",
+        "steps": [
+          "Clean laptop or monitor casing",
+          "Install two-way mirror",
+          "Mount display and controller behind",
+          "Software configuration"
+        ],
+        "scaling": "Custom smart home installations."
+      },
+      {
+        "product": "Educational Robotics Chassis",
+        "value": "₹2,350 per kit",
+        "difficulty": "Medium",
+        "tools": [
+          "Drill",
+          "Zip Ties"
+        ],
+        "description": "Structural bases for student robots using rigid motherboard waste.",
+        "steps": [
+          "Identify structural points on PCB",
+          "Drill mounting for motors and sensors",
+          "Standardize hole patterns for Arduino/Pi"
+        ],
+        "scaling": "Bulk supply to STEM education centers."
+      },
+      {
+        "product": "Precision PCB Bookmarks",
+        "value": "₹450 each",
+        "difficulty": "Easy",
+        "tools": [
+          "Thin-blade Saw",
+          "Sander"
+        ],
+        "description": "Sleek, high-durability bookmarks for the modern reader.",
+        "steps": [
+          "Cut PCB into thin strips",
+          "Sander edges smooth",
+          "Add ribbon through pre-drilled hole"
+        ],
+        "scaling": "Perfect for library gift-shops and e-waste awareness events."
+      },
+      {
+        "product": "Data-Sculpture Wall Art",
+        "value": "₹25,000+ (Project based)",
+        "difficulty": "Hard",
+        "tools": [
+          "Frame",
+          "Aesthetic layout"
+        ],
+        "description": "Large-scale architectural features composed of sorted and colored e-waste.",
+        "steps": [
+          "Sort e-waste by color (Green, Blue, Black)",
+          "Grid layout on backing panel",
+          "Secure with industrial adhesive",
+          "Frame and light"
+        ],
+        "scaling": "Corporate headquarters lobby installations."
+      },
+      {
+        "product": "Tech-Inlaid Table Tops",
+        "value": "₹45,000 - ₹1,10,000",
+        "difficulty": "Hard",
+        "tools": [
+          "Table Mold",
+          "Industrial Resin"
+        ],
+        "description": "Premium conference or cafe tables featuring a full 'cityscape' of motherboards.",
+        "steps": [
+          "Layout full boards on table base",
+          "Seal with air-tight barrier",
+          "Pour high-volume resin",
+          "Vacuum degas",
+          "Level and sand"
+        ],
+        "scaling": "B2B supply for tech company office fit-outs."
+      }
+    ]
+  },
+  {
+    "id": "food-scraps",
+    "material": "Food Scraps / Organic",
+    "keywords": [
+      "food",
+      "scrap",
+      "organic",
+      "peel",
+      "waste",
+      "compost"
+    ],
+    "category": "Organic",
+    "transformations": [
+      {
+        "product": "Bokashi Liquid Gold",
+        "value": "₹930 per liter",
+        "difficulty": "Medium",
+        "tools": [
+          "Bokashi Bin",
+          "Microbial Bran"
+        ],
+        "description": "Nutrient-dense liquid fertilizer that repairs urban soil.",
+        "steps": [
+          "Collect scraps in airtight bin",
+          "Add Bokashi bran weekly",
+          "Drain liquid every 3 days",
+          "Dilute for garden use"
+        ],
+        "scaling": "Local soil regeneration service for urban community gardens."
+      },
+      {
+        "product": "Artisanal Citrus Cleaning Solvents",
+        "value": "₹750 - ₹1,400",
+        "difficulty": "Easy",
+        "tools": [
+          "Glass Jars",
+          "White Vinegar"
+        ],
+        "description": "Eco-friendly, chemical-free all-purpose cleaners with natural scent.",
+        "steps": [
+          "Collect citrus peels",
+          "Fill jar and cover with vinegar",
+          "Steep for 2 weeks",
+          "Strain and bottle"
+        ],
+        "scaling": "Subscription model: 'The Zero Waste Home Kit'."
+      },
+      {
+        "product": "Dehydrated Fruit Leather Snacks",
+        "value": "₹550 per pack",
+        "difficulty": "Easy",
+        "tools": [
+          "Dehydrator",
+          "Blender"
+        ],
+        "description": "Healthy snacks from overripe or bruised fruit.",
+        "steps": [
+          "Blend fruit to smooth pulp",
+          "Spread on drying sheets",
+          "Dehydrate at low temp",
+          "Cut into strips",
+          "Package with logo"
+        ],
+        "scaling": "Wholesale to local fitness centers or health food stores."
+      },
+      {
+        "product": "Organic Mushroom Growth Kits",
+        "value": "₹2,350 - ₹3,750",
+        "difficulty": "Hard",
+        "tools": [
+          "Sterilization Unit",
+          "Fungi Spores",
+          "Growing Bags"
+        ],
+        "description": "Turn coffee grounds and food pulp into edible gourmet mushrooms.",
+        "steps": [
+          "Pasteurize organic waste",
+          "Innoculate with spores",
+          "Maintain humidity for 3 weeks",
+          "Harvest and package"
+        ],
+        "scaling": "Scaling to local restaurant supply or retail kit model."
+      },
+      {
+        "product": "Pulp-Based Sustainable Packaging",
+        "value": "₹280 - ₹470 per mold",
+        "difficulty": "Hard",
+        "tools": [
+          "Blender",
+          "Vacuum Plate",
+          "Industrial Press"
+        ],
+        "description": "Biodegradable, molded packaging to replace styrofoam.",
+        "steps": [
+          "Blend scraps into smooth slurry",
+          "Refine fiber with eco-safe additives",
+          "Press into custom product molds",
+          "Heat dry for rigidity"
+        ],
+        "scaling": "Contract manufacturing for eco-conscious hardware brands."
+      },
+      {
+        "product": "Natural Textile Dye",
+        "value": "₹1,400 per set",
+        "difficulty": "Easy",
+        "tools": [
+          "Boiling Pot",
+          "Alum (Mordant)"
+        ],
+        "description": "Vibrant dyes extracted from avocado pits, onion skins, and berries.",
+        "steps": [
+          "Macerate scraps and boil",
+          "Extract pigment with mordant",
+          "Strain and bottle concentrate",
+          "Dye natural fabrics"
+        ],
+        "scaling": "Sales to boutique sustainable textile artists."
+      }
+    ]
+  },
+  {
+    "id": "food-scraps",
+    "material": "General Food & Organic Scraps",
+    "keywords": [
+      "food",
+      "scrap",
+      "organic",
+      "fruit",
+      "vegetable",
+      "peel",
+      "waste"
+    ],
+    "category": "Organic",
+    "transformations": [
+      {
+        "product": "Community Compost Model",
+        "value": "₹370/bucket",
+        "difficulty": "Easy",
+        "tools": [
+          "Aerated Bin",
+          "Pitchfork"
+        ],
+        "description": "Large-scale aerobic composting service for residential societies.",
+        "steps": [
+          "Set up community bins",
+          "Layer browns (carbon) and greens (nitrogen)",
+          "Turn weekly",
+          "Sieve and bag final product"
+        ],
+        "scaling": "Urban waste management service for housing societies."
+      },
+      {
+        "product": "Animal Feed Pellets",
+        "value": "₹85/kg",
+        "difficulty": "Medium",
+        "tools": [
+          "Industrial Dryer",
+          "Pelletizer"
+        ],
+        "description": "Converting safe, non-meat food scraps into high-nutrient livestock feed.",
+        "steps": [
+          "Collect sorted vegetable waste",
+          "Dehydrate at high temp",
+          "Grind and pelletize",
+          "Pack for regional distribution"
+        ],
+        "scaling": "B2B supply to poultry and cattle farmers."
+      },
+      {
+        "product": "Dried Peel Fire-Starters",
+        "value": "₹450 per pack",
+        "difficulty": "Easy",
+        "tools": [
+          "Solar Dryer"
+        ],
+        "description": "Sustainably dried citrus and aromatic peels for clean hearth fires.",
+        "steps": [
+          "Clean citrus scraps",
+          "Solar dry until brittle",
+          "Bundle with jute twine",
+          "Package in recycled paper"
+        ],
+        "scaling": "Seasonal sales for camping and home decor."
+      },
+      {
+        "product": "Bio-Enzyme Cleaner",
+        "value": "₹180 per liter",
+        "difficulty": "Easy",
+        "tools": [
+          "Airtight Jars",
+          "Jaggery"
+        ],
+        "description": "Multi-purpose cleaner derived from fermented citrus and fruit peels.",
+        "steps": [
+          "Mix 1 part jaggery, 3 parts peels, 10 parts water",
+          "Ferment for 90 days",
+          "Release gases weekly",
+          "Filter and dilute"
+        ],
+        "scaling": "Local supply to eco-cleaning awareness groups."
+      },
+      {
+        "product": "Natural Plant Hormone Tea",
+        "value": "₹280/vial",
+        "difficulty": "Easy",
+        "tools": [
+          "Fermentation Tank"
+        ],
+        "description": "Liquid growth stimulant made from sprouted bean and seed waste.",
+        "steps": [
+          "Macerate sprouted scraps",
+          "Ferment with molasses",
+          "Strain and concentrate",
+          "Formula test"
+        ],
+        "scaling": "Sales to urban gardening enthusiasts."
+      },
+      {
+        "product": "Seed Bomb Kits",
+        "value": "₹370 per set",
+        "difficulty": "Easy",
+        "tools": [
+          "Clay",
+          "Compost",
+          "Seeds"
+        ],
+        "description": "Educational reforestation kits using organic waste as a nutrient carrier.",
+        "steps": [
+          "Mix organic compost with clay",
+          "Insert native seeds",
+          "Roll into balls and dry",
+          "Package with instructions"
+        ],
+        "scaling": "Ideal for school programs and eco-tourism gifts."
+      },
+      {
+        "product": "Natural Watercolor Pigment",
+        "value": "₹1,400 per palette",
+        "difficulty": "Medium",
+        "tools": [
+          "Mortar and Pestle",
+          "Gum Arabic"
+        ],
+        "description": "Professional artists' paints derived from beets, spinach, and pomegranate waste.",
+        "steps": [
+          "Extract juices from organic scraps",
+          "Dehydrate into powder",
+          "Mix with binder (Gum Arabic)",
+          "Set in shallow tins"
+        ],
+        "scaling": "Sales to sustainable art communities."
+      },
+      {
+        "product": "Organic Pulp Paper (Textured)",
+        "value": "₹85/sheet",
+        "difficulty": "Medium",
+        "tools": [
+          "Blender",
+          "Mesh Deckle"
+        ],
+        "description": "Unique, high-texture paper adding vegetable fibers for an artisanal look.",
+        "steps": [
+          "Blend organic waste with paper pulp",
+          "Form sheets on mesh",
+          "Press and sun-dry",
+          "Trim for stationery"
+        ],
+        "scaling": "Custom wedding and event stationery."
+      },
+      {
+        "product": "Fermented Foliar Spray",
+        "value": "₹930 per drum",
+        "difficulty": "Medium",
+        "tools": [
+          "Drums",
+          "EM-1 Solution"
+        ],
+        "description": "Industrial-scale organic pest repellent and nutrient boost.",
+        "steps": [
+          "Collect fruit/veg scraps",
+          "Ferment with beneficial microbes",
+          "Strain and stabilize",
+          "Test for efficacy"
+        ],
+        "scaling": "Regional agricultural consultancy services."
+      },
+      {
+        "product": "Waste-to-Energy (Biogas)",
+        "value": "Variable Savings",
+        "difficulty": "Hard",
+        "tools": [
+          "Digester Bag",
+          "Gas Pipe"
+        ],
+        "description": "Small-scale biogas reactors converting food slurry into cooking fuel.",
+        "steps": [
+          "Feed organic slurry into digester",
+          "Monitor pH and temperature",
+          "Collect methane for cooking",
+          "Use sludge as fertilizer"
+        ],
+        "scaling": "Rural community energy empowerment projects."
+      },
+      {
+        "product": "Dehydrated Soup Bases",
+        "value": "₹370 per jar",
+        "difficulty": "Medium",
+        "tools": [
+          "Industrial Dehydrator",
+          "Vacuum Sealer"
+        ],
+        "description": "Nutrient-dense vegetable stocks made from sorted, clean peel waste.",
+        "steps": [
+          "Sanitize vegetable scraps",
+          "Deep dehydrate",
+          "Grind into powder",
+          "Vacuum seal for longevity"
+        ],
+        "scaling": "Sales to eco-grocery stores."
+      },
+      {
+        "product": "Sustainable Pulp Packaging",
+        "value": "₹15/box",
+        "difficulty": "Hard",
+        "tools": [
+          "Compression Press",
+          "Custom Molds"
+        ],
+        "description": "Replacing styrofoam with biodegradable molded pulp using organic agricultural waste.",
+        "steps": [
+          "Shred food-grade organic scrap",
+          "Mix with natural starch",
+          "Heat compress in molds",
+          "Dry into rigid protective shells"
+        ],
+        "scaling": "B2B supply for electronics and luxury goods packaging."
+      },
+      {
+        "product": "Liquid Bio-Slurry Fertilizer",
+        "value": "₹370 per liter",
+        "difficulty": "Easy",
+        "tools": [
+          "Fermentation Tank"
+        ],
+        "description": "High-nutrient organic plant food derived from concentrated food-scrap maceration.",
+        "steps": [
+          "Grind assorted organic waste into slurry",
+          "Ferment in aerobic conditions with natural accelerators",
+          "Strain and stabilize PH",
+          "Bottle and brand"
+        ],
+        "scaling": "Local residential gardening supply subscriptions."
+      },
+      {
+        "product": "Gourmet Mushroom Grow-Kits",
+        "value": "₹1,400 - ₹3,250",
+        "difficulty": "Medium",
+        "tools": [
+          "Sterilizer",
+          "Mycelium Spores"
+        ],
+        "description": "Educational indoor kits using vegetable and fruit pulp as a growing substrate.",
+        "steps": [
+          "Collect sorted fruit/veg pulp",
+          "Pasteurize and mix with grains",
+          "Inculate with mushroom spores",
+          "Seal in breathable bags"
+        ],
+        "scaling": "E-commerce platform for home-hobbyists."
+      },
+      {
+        "product": "Natural Watercolor Pigment",
+        "value": "₹1,850 per set",
+        "difficulty": "Medium",
+        "tools": [
+          "Mortar and Pestle",
+          "Gum Arabic"
+        ],
+        "description": "Artisan artists' paints extracted from beet, spinach, and onion waste.",
+        "steps": [
+          "Dry organic fragments into brittle state",
+          "Grind into ultra-fine powder",
+          "Mix with natural binder (Gum Arabic)",
+          "Set in shallow palettes"
+        ],
+        "scaling": "Niche art supply stores and eco-stationary brands."
+      },
+      {
+        "product": "Dehydrated Soup Bases",
+        "value": "₹370 per jar",
+        "difficulty": "Medium",
+        "tools": [
+          "Industrial Dehydrator",
+          "Vacuum Sealer"
+        ],
+        "description": "Nutrient-dense vegetable stocks made from sorted, clean vegetable peel waste.",
+        "steps": [
+          "Sanitize vegetable scraps",
+          "Deep dehydrate",
+          "Grind into powder",
+          "Vacuum seal for longevity"
+        ],
+        "scaling": "Sales to eco-grocery stores and healthy food markets."
+      },
+      {
+        "product": "Natural Citrus Solvent",
+        "value": "₹1,400 per liter",
+        "difficulty": "Medium",
+        "tools": [
+          "Maceration Vessel"
+        ],
+        "description": "Powerful, eco-friendly degreaser derived from orange and lemon d-limonene.",
+        "steps": [
+          "Soak citrus peels in vinegar for 3 weeks",
+          "Strain and concentrate",
+          "Formula adjustment for surface safety"
+        ],
+        "scaling": "Commercial supply for eco-cleaning services."
+      },
+      {
+        "product": "Waste-to-Energy Biogas Prototype",
+        "value": "Variable Savings",
+        "difficulty": "Hard",
+        "tools": [
+          "Digester Bag",
+          "Gas Pipe"
+        ],
+        "description": "Small-scale biogas reactors converting food slurry into cooking fuel.",
+        "steps": [
+          "Feed organic slurry into digester",
+          "Monitor pH and temperature",
+          "Collect methane for cooking",
+          "Use sludge as fertilizer"
+        ],
+        "scaling": "Rural community energy empowerment projects."
+      }
+    ]
+  },
+  {
+    "id": "e-waste",
+    "material": "E-Waste / Electronics",
+    "keywords": [
+      "electronic",
+      "phone",
+      "circuit",
+      "computer",
+      "cable",
+      "wire",
+      "laptop",
+      "keyboard"
+    ],
+    "category": "Electronics",
+    "transformations": [
+      {
+        "product": "Circuit Board Jewelry",
+        "value": "₹1,200 - ₹3,500",
+        "difficulty": "Medium",
+        "tools": [
+          "Dremel Tool",
+          "Epoxy Resin",
+          "Jewelry Findings"
+        ],
+        "description": "High-tech aesthetic artisan jewelry made from intricate motherboard patterns.",
+        "steps": [
+          "Cut attractive sections of circuit boards",
+          "Sand down sharp solder points",
+          "Coat completely in clear epoxy resin",
+          "Attach hooks or chain links"
+        ],
+        "scaling": "Online artisan shops targeting tech enthusiasts and gamers."
+      },
+      {
+        "product": "Copper Wire Bonsai Trees",
+        "value": "₹2,500 - ₹8,000",
+        "difficulty": "Medium",
+        "tools": [
+          "Wire Cutters",
+          "Pliers",
+          "Stone Base"
+        ],
+        "description": "Intricate decorative sculptures using stripped copper wire from old cables.",
+        "steps": [
+          "Strip insulation from cables safely",
+          "Bundle wires to form the trunk",
+          "Twist and fan out to create branches",
+          "Mount securely to a decorative stone base"
+        ],
+        "scaling": "Boutique home decor stores and corporate gifts."
+      },
+      {
+        "product": "Keyboard Keycap Mosaics",
+        "value": "₹4,000 - ₹12,000",
+        "difficulty": "Hard",
+        "tools": [
+          "Superglue",
+          "Canvas/Wood Board"
+        ],
+        "description": "Large-scale pixel art portraits and mosaics made entirely of old keyboard keys.",
+        "steps": [
+          "Harvest keys from broken keyboards",
+          "Sort by color and height",
+          "Map out pixel art design",
+          "Glue onto backing board"
+        ],
+        "scaling": "Commissioned pieces for tech startups and gaming cafes."
+      }
+    ]
+  },
+  {
+    "id": "old-tires",
+    "material": "Rubber Tires",
+    "keywords": [
+      "tire",
+      "rubber",
+      "wheel",
+      "tyre"
+    ],
+    "category": "Rubber",
+    "transformations": [
+      {
+        "product": "Upcycled Rope Ottoman",
+        "value": "₹3,500 - ₹6,000",
+        "difficulty": "Medium",
+        "tools": [
+          "Jute Rope",
+          "Hot Glue Gun",
+          "MDF Board",
+          "Drill"
+        ],
+        "description": "Rustic and durable seating that completely hides the original tire.",
+        "steps": [
+          "Clean tire thoroughly",
+          "Attach circular MDF board to top and bottom",
+          "Coil and glue thick jute rope around the entire surface",
+          "Seal with a clear coat"
+        ],
+        "scaling": "Eco-friendly furniture stores and outdoor cafe seating."
+      },
+      {
+        "product": "Playground Mulch/Matting",
+        "value": "₹800 per bag",
+        "difficulty": "Hard",
+        "tools": [
+          "Industrial Shredder",
+          "Magnetic Separator"
+        ],
+        "description": "Safe, shock-absorbing ground cover for playgrounds.",
+        "steps": [
+          "Remove steel belts from tires",
+          "Shred rubber into small, uniform pieces",
+          "Tumble to remove sharp edges",
+          "Color dye if desired"
+        ],
+        "scaling": "B2B supply for municipalities and school districts."
+      },
+      {
+        "product": "Tire Tread Planters",
+        "value": "₹900 - ₹2,000",
+        "difficulty": "Easy",
+        "tools": [
+          "Heavy Knife",
+          "Vibrant Exterior Paint"
+        ],
+        "description": "Inverted and scalloped tires painted bright colors for hardy outdoor planting.",
+        "steps": [
+          "Cut a scalloped pattern into the sidewall",
+          "Turn the tire inside out (requires strength)",
+          "Paint with weatherproof colors",
+          "Fill with soil"
+        ],
+        "scaling": "Local nurseries and community gardening groups."
+      }
+    ]
+  },
+  {
+    "id": "soft-plastics",
+    "material": "Soft Plastics / Polythene",
+    "keywords": [
+      "plastic bag",
+      "wrapper",
+      "polythene",
+      "packaging",
+      "film"
+    ],
+    "category": "Plastic",
+    "transformations": [
+      {
+        "product": "Fused Plastic 'Fabric' Tote",
+        "value": "₹1,200 - ₹2,500",
+        "difficulty": "Medium",
+        "tools": [
+          "Iron",
+          "Parchment Paper",
+          "Sewing Machine"
+        ],
+        "description": "Durable, waterproof bags made by fusing multiple layers of plastic grocery bags into a thick, leather-like material.",
+        "steps": [
+          "Layer 6-8 plastic bags flat",
+          "Place between parchment paper",
+          "Iron on medium heat until fused into a solid sheet",
+          "Cut and sew into tote bags"
+        ],
+        "scaling": "Fashion accessories for eco-conscious demographics."
+      },
+      {
+        "product": "Woven Plarn Mats",
+        "value": "₹1,500 - ₹4,000",
+        "difficulty": "Medium",
+        "tools": [
+          "Scissors",
+          "Crochet Hook"
+        ],
+        "description": "Thick, waterproof sleeping mats or rugs made from 'Plarn' (Plastic Yarn).",
+        "steps": [
+          "Cut bags into continuous loops to make plarn",
+          "Ball up the plarn",
+          "Crochet or weave into thick, textured mats",
+          "Finish edges securely"
+        ],
+        "scaling": "Can be sold as outdoor rugs or donated via NGO partnerships."
+      }
+    ]
+  },
+  {
+    "id": "food-organic",
+    "material": "Food & Organic Waste",
+    "keywords": [
+      "food",
+      "scrap",
+      "peel",
+      "vegetable",
+      "fruit",
+      "organic",
+      "compost"
+    ],
+    "category": "Organic",
+    "transformations": [
+      {
+        "product": "Citrus Bio-Enzyme Cleaner",
+        "value": "₹300 per liter",
+        "difficulty": "Easy",
+        "tools": [
+          "Airtight Container",
+          "Jaggery/Sugar",
+          "Water"
+        ],
+        "description": "A potent, natural, multi-purpose cleaning liquid fermented from citrus peels.",
+        "steps": [
+          "Mix 1 part jaggery, 3 parts citrus peels, 10 parts water",
+          "Store in an airtight container",
+          "Loosen cap daily to release gas for 3 months",
+          "Filter the clear liquid and bottle"
+        ],
+        "scaling": "Sell in refilleries and zero-waste stores."
+      },
+      {
+        "product": "Premium Vermicompost",
+        "value": "₹50 - ₹120 per kg",
+        "difficulty": "Medium",
+        "tools": [
+          "Compost Bin",
+          "Red Wiggler Worms",
+          "Shredded Paper"
+        ],
+        "description": "Nutrient-dense organic fertilizer produced using specialized worms.",
+        "steps": [
+          "Set up bin with bedding (paper, cardboard)",
+          "Add worms and moderate amounts of food scraps",
+          "Maintain moisture levels",
+          "Harvest dark castings after 2-3 months"
+        ],
+        "scaling": "Supply local urban farmers and home gardeners."
+      }
+    ]
+  }
+]
